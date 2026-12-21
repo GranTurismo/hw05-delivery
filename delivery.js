@@ -9,9 +9,9 @@
 */
 
 //Data
-const distance = 13; //KM
-const isMember = true;
-const orderTotal = 35; //GEL
+const distance = 4; //KM
+const isMember = false;
+const orderTotal = 66; //GEL
 let deliveryCost = 0; //0 GEL = free delivery by default
 let totalCostToPay;
 

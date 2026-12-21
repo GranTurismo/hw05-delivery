@@ -5,3 +5,4 @@
 |   8KM  |   NO    |   31GEL   |    9.4GEL   |  40.4GEL |
 |  13KM  |   NO    |   40GEL   |    13.4GEL  |  53.4GEL |
 |  13KM  |   YES   |   35GEL   |    3.9GEL   |  38.9GEL |
+|   4KM  |   NO    |   66GEL   |    1.2GEL   |  67.2GEL |
