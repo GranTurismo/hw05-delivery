@@ -1,5 +1,5 @@
 |Distance|Is Member|Order Total|Delivery Cost|Total Cost|
-|-------------------------------------------------------|
+|--------|---------|-----------|-------------|----------|
 |   4KM  |   YES   |   50GEL   |     0GEL    |   50GEL  |
 |   1KM  |   YES   |   25GEL   |    0.3GEL   |  25.3GEL |
 |   8KM  |   NO    |   31GEL   |    9.4GEL   |  40.4GEL |
